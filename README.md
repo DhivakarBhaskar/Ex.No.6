@@ -70,7 +70,7 @@ From the repository root:
 ```bash
 python -m unittest discover -s tests -v
 ```
-Tests cover valid calculations, threshold behaviour, zero/negative values, strings, booleans, NaN, and infinity. See [test report](docs/test_report.md). Do not report tests as passed unless the command has actually been run.
+The suite contains 17 checks: 11 calculation tests and 6 API integration tests. It covers threshold behaviour, invalid values, malformed JSON, wrong request shape, and unknown routes. GitHub Actions also compiles the C and Java programs. See [test report](docs/test_report.md). Do not report tests as passed unless the command has actually been run.
 
 ## Prompt chain and quality analysis
 See [prompt chain](docs/prompt_chain.md), [debugging and optimisation](docs/debugging_and_optimisation.md), and [code quality comparison](docs/code_quality_comparison.md).
@@ -79,4 +79,4 @@ See [prompt chain](docs/prompt_chain.md), [debugging and optimisation](docs/debu
 The calculation uses a fixed number of arithmetic operations and validations: time O(1), auxiliary space O(1). The API calculation is also constant-time for this fixed-size request.
 
 ## Result
-The repository provides equivalent Python, C, and Java implementations, a Python JSON API, Python unit tests, prompt-chain documentation, debugging and optimisation analysis, complexity explanation, and a transparent code-quality comparison framework. No measured AI-product comparison or test pass claim is fabricated.
+The repository provides equivalent Python, C, and Java implementations, a Python JSON API, Python unit tests, prompt-chain documentation, debugging and optimisation analysis, complexity explanation, and a transparent code-quality comparison framework. A GitHub Actions workflow is included to run the Python suite and compile C/Java on pushes and pull requests. No measured AI-product comparison or test pass claim is fabricated.
