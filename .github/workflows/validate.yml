@@ -1,0 +1,25 @@
+name: Validate Ex.No.6
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Run unit and API integration tests
+        run: python -m unittest discover -s tests -v
+
+  compile-c-and-java:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile C program
+        run: gcc -std=c11 -Wall -Wextra -Wpedantic c/stress_analyzer.c -o stress_analyzer
+      - name: Compile Java program
+        run: javac java/StressAnalyzer.java
