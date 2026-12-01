@@ -5,7 +5,7 @@ Run from repository root:
 python -m unittest discover -s tests -v
 ```
 
-The suite defines 11 tests: known calculation, exact threshold, above threshold, below threshold, zero force, negative area, zero allowable stress, string, boolean, NaN, and infinity.
+The suite defines 17 tests (11 calculation tests and 6 API integration tests): known calculation, exact threshold, above threshold, below threshold, zero force, negative area, zero allowable stress, string, boolean, NaN, and infinity.
 
 The test imports from the python directory using a path relative to the test file, so the root command does not require manual PYTHONPATH configuration.
 
@@ -22,7 +22,7 @@ The test imports from the python directory using a path relative to the test fil
 | Empty/oversized body | 400 |
 
 ## Execution evidence
-This is a test plan and expected-result specification. Do not label tests passed until the command is executed. Record date, Python version, exact command, number run, and pass/fail summary after execution.
+This is the test plan and expected-result specification. GitHub Actions is configured to execute the suite on pushes and pull requests. Do not label tests passed until the workflow reports success. Record date, Python version, exact command, number run, and pass/fail summary after execution.
 
 Compile C:
 ```bash
