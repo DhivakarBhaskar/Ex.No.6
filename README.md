@@ -21,15 +21,15 @@ Create a small educational program that calculates axial stress and factor of sa
 
 ### Formulae
 
-\[
+$$
 \text{Axial stress (MPa)} = \frac{\text{Force (N)}}{\text{Area (mm}^2\text{)}}
-\]
+$$
 
 Since 1 N/mm² = 1 MPa, no additional unit conversion is needed.
 
-\[
+$$
 \text{Factor of safety} = \frac{\text{Allowable stress}}{\text{Calculated stress}}
-\]
+$$
 
 For this classroom exercise, the program displays **SAFE** when the factor of safety is at least **1.5**, otherwise it displays **REVIEW**. The value 1.5 is an illustrative project threshold only; it is not a design-code recommendation.
 
